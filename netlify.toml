@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/shy delight by sk - event catering & live stations"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/Shy Delight by SK - Event Catering & Live Stations.html"
+  to = "/"
+  status = 301
