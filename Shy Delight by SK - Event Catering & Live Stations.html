@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shy Delight by SK | Live Food Stations, Dessert Tables & Door Gifts Malaysia</title>
+    <meta name="description" content="Shy Delight by SK (@shy_delight_by_sk) - Kuala Lumpur Halal Event Catering, Live Food Stations, Panipuri, Cendol, Dessert Tables & Custom Door Gifts covering all Malaysia.">
+    
+    <!-- Google Fonts: Cormorant Garamond (Display) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for crisp UI & festive icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        maroon: {
+                            50: '#fdf2f4',
+                            100: '#fce7eb',
+                            200: '#f9d0d9',
+                            700: '#9e1c3f',
+                            800: '#831836',
+                            900: '#6b122b',
+                            950: '#4a091b',
+                        },
+                        blush: {
+                            50: '#fff9fa',
+                            100: '#fdf0f3',
+                            200: '#fae0e6',
+                            300: '#f5c2ce',
+                        },
+                        gold: {
+                            400: '#eab308',
+                            500: '#d4af37',
+                            600: '#b59020',
+                            700: '#8f6f12',
+                        },
+                        cream: '#fcf9f5',
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(107, 18, 43, 0.08)',
+                        'gold': '0 8px 24px -4px rgba(212, 175, 55, 0.28)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #fcf9f5;
+            color: #2d1b20;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Subtle fairy-light radial shimmer for hero */
+        .hero-pattern {
+            background-color: #6b122b;
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.22) 0%, transparent 35%),
+                radial-gradient(circle at 85% 15%, rgba(245, 194, 206, 0.2) 0%, transparent 40%),
+                radial-gradient(circle at 50% 90%, rgba(212, 175, 55, 0.16) 0%, transparent 45%),
+                linear-gradient(135deg, #4a091b 0%, #7d1533 50%, #5c0e24 100%);
+        }
+
+        /* Hide scrollbars cleanly on horizontal category tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Custom animation for toast & floating elements */
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.45); }
+            50% { box-shadow: 0 0 0 8px rgba(212, 175, 55, 0); }
+        }
+        .glow-badge {
+            animation: pulseGlow 2.6s infinite;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-maroon-800 selection:text-white pb-24 md:pb-12">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-maroon-950 text-blush-100 text-xs sm:text-sm py-2 px-4 text-center border-b border-gold-500/30">
+        <span class="inline-flex items-center gap-1.5 font-medium">
+            <span class="text-gold-400">✦</span> 
+            <span>HQ Kuala Lumpur • Covering All Malaysia 🇲🇾</span>
+            <span class="hidden sm:inline text-gold-400 mx-1">|</span>
+            <span class="hidden sm:inline text-blush-200">100% Halal • SSM & KPM Registered</span>
+        </span>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-blush-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <!-- Brand Identity -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-maroon-800 to-maroon-950 border-2 border-gold-500 flex items-center justify-center text-gold-400 shadow-md group-hover:scale-105 transition-transform shrink-0">
+                    <i class="fa-solid fa-crown text-base sm:text-lg"></i>
+                </div>
+                <div>
+                    <h1 class="font-display font-bold text-xl sm:text-2xl text-maroon-900 leading-none tracking-tight">
+                        Shy Delight <span class="text-gold-600 italic">by SK</span>
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-maroon-700/80 font-medium mt-0.5">@shy_delight_by_sk</p>
+                </div>
+            </a>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="https://wa.me/601151114515?text=Hi%20Shy%20Delight%20by%20SK!%20I%20would%20like%20to%20inquire%20about%20catering%20and%20live%20stations." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition">
+                    <i class="fa-brands fa-whatsapp text-base text-emerald-600"></i>
+                    <span>011-5111 4515</span>
+                </a>
+
+                <button onclick="toggleDrawer(true)" 
+                        aria-label="Open Event Package Cart"
+                        class="relative inline-flex items-center gap-2 bg-maroon-800 hover:bg-maroon-900 active:scale-95 text-white px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-md transition cursor-pointer">
+                    <i class="fa-solid fa-basket-shopping text-gold-400"></i>
+                    <span>My Package</span>
+                    <span id="headerCartBadge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-bold bg-gold-500 text-maroon-950 rounded-full">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern text-white relative overflow-hidden">
+        <!-- Decorative subtle arches -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#d4af37 1px, transparent 1px); background-size: 24px 24px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <!-- Festive Pill -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-gold-400/40 text-gold-300 text-xs sm:text-sm font-semibold mb-5 glow-badge">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>WE ARE PLEASURE TO SERVE YOU</span>
+                </div>
+
+                <h2 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.12] tracking-tight mb-4">
+                    Unforgettable <span class="text-gold-400 italic">Live Food Stations</span> & Custom Dessert Tables
+                </h2>
+
+                <p class="text-blush-100/90 text-sm sm:text-base lg:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
+                    Elevate your Weddings, Engagements, Gender Reveals, Birthdays & Corporate Events with our fairy-lit umbrella booths, authentic Malaysian & Indian street food stations, and bespoke door gifts.
+                </p>
+
+                <!-- Hero CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 mb-10">
+                    <a href="#stations-catalog" 
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-500 text-maroon-950 font-bold px-7 py-3.5 rounded-full shadow-gold transition transform hover:-translate-y-0.5 text-sm sm:text-base">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Explore 14 Live Stations</span>
+                    </a>
+                    
+                    <a href="https://wa.me/601151114515?text=Hi%20Shy%20Delight%20by%20SK!%20I%20saw%20your%20website%20and%20want%20to%20check%20date%20availability." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/12 hover:bg-white/20 backdrop-blur-md text-white border border-white/30 font-semibold px-7 py-3.5 rounded-full transition text-sm sm:text-base">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+                        <span>Direct WhatsApp (011-5111 4515)</span>
+                    </a>
+                </div>
+
+                <!-- 6 Trust Badges Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 sm:gap-3 text-left">
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-certificate text-sm"></i>
+                        </div>
+                        <span class="text-xs font-semibold leading-tight text-white">100% Halal Certified</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-gold-500/20 text-gold-300 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-file-shield text-sm"></i>
+                        </div>
+                        <span class="text-xs font-semibold leading-tight text-white">SSM & KPM Registered</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-rose-400/20 text-rose-200 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-map-location-dot text-sm"></i>
+                        </div>
+                        <span class="text-xs font-semibold leading-tight text-white">HQ KL • All Malaysia</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-amber-400/20 text-amber-200 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-award text-sm"></i>
+                        </div>
+                        <span class="text-xs font-semibold leading-tight text-white">Premium Ingredients</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-purple-400/20 text-purple-200 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-user-tie text-sm"></i>
+                        </div>
+                        <span class="text-xs font-semibold leading-tight text-white">Professional Crew</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-sky-400/20 text-sky-200 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-clock text-sm"></i>
+                        </div>
+                        <span class="text-xs font-semibold leading-tight text-white">On-Time Setup</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Mini Strip -->
+    <section class="bg-blush-100 border-b border-blush-200 py-5 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-4 sm:gap-10 text-xs sm:text-sm text-maroon-900 font-medium">
+            <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-maroon-800 text-white font-bold text-xs flex items-center justify-center">1</span>
+                <span>Select Live Stations & Guest Pax</span>
+            </div>
+            <i class="fa-solid fa-chevron-right text-gold-600 hidden sm:inline text-xs"></i>
+            <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-maroon-800 text-white font-bold text-xs flex items-center justify-center">2</span>
+                <span>Enter Event Date & Location</span>
+            </div>
+            <i class="fa-solid fa-chevron-right text-gold-600 hidden sm:inline text-xs"></i>
+            <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center"><i class="fa-brands fa-whatsapp"></i></span>
+                <span>Instant Quote via WhatsApp</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Catalog & Station Builder Section -->
+    <main id="stations-catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14">
+        
+        <!-- Section Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-8">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Build Your Custom Event Menu</span>
+            <h3 class="font-display font-bold text-3xl sm:text-4xl text-maroon-900 mt-1">Signature Live Stations & Packages</h3>
+            <p class="text-sm sm:text-base text-stone-600 mt-2">
+                Choose your preferred stations, select estimated guest portions (Pax), add custom flavor or theme requests, and build your booking list.
+            </p>
+        </div>
+
+        <!-- Filter Tabs & Search Bar Controls -->
+        <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-soft border border-blush-200 mb-8">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                
+                <!-- Category Filter Pills -->
+                <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0">
+                    <button data-category="all" class="filter-tab active shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-maroon-800 text-white shadow-sm cursor-pointer">
+                        All Services (14)
+                    </button>
+                    <button data-category="live-food" class="filter-tab shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-blush-50 text-maroon-800 hover:bg-blush-100 border border-blush-200 cursor-pointer">
+                        Live Food Stations
+                    </button>
+                    <button data-category="sweet-dessert" class="filter-tab shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-blush-50 text-maroon-800 hover:bg-blush-100 border border-blush-200 cursor-pointer">
+                        Sweet & Dessert Stations
+                    </button>
+                    <button data-category="beverages" class="filter-tab shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-blush-50 text-maroon-800 hover:bg-blush-100 border border-blush-200 cursor-pointer">
+                        Beverages & Coolers
+                    </button>
+                    <button data-category="door-gifts" class="filter-tab shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-blush-50 text-maroon-800 hover:bg-blush-100 border border-blush-200 cursor-pointer">
+                        Door Gifts & Traditional
+                    </button>
+                </div>
+
+                <!-- Search Input -->
+                <div class="relative w-full lg:w-72 shrink-0">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-maroon-700/50 text-sm"></i>
+                    <input type="text" id="stationSearch" placeholder="Search Panipuri, Cendol, Door Gifts..." 
+                           class="w-full pl-10 pr-9 py-2.5 rounded-full bg-cream border border-blush-200 text-sm text-maroon-950 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-maroon-700/30 focus:border-maroon-700 transition">
+                    <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-maroon-800 text-xs">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stations Grid -->
+        <div id="stationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Dynamically populated by JavaScript -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="emptySearchState" class="hidden text-center py-16 bg-white rounded-3xl border border-blush-200 shadow-soft">
+            <div class="w-16 h-16 rounded-full bg-blush-100 text-maroon-800 flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <h4 class="font-display font-bold text-2xl text-maroon-900">No matching stations found</h4>
+            <p class="text-sm text-stone-500 mt-1 mb-5">Try searching another keyword or reset your filters to see all 14 offerings.</p>
+            <button onclick="resetFilters()" class="px-5 py-2.5 rounded-full bg-maroon-800 text-white text-sm font-semibold hover:bg-maroon-900 transition">
+                Show All 14 Services
+            </button>
+        </div>
+
+        <!-- Signature Aesthetic Highlight Banner -->
+        <section class="mt-14 bg-gradient-to-br from-maroon-900 via-maroon-800 to-maroon-950 rounded-3xl p-6 sm:p-10 text-white shadow-xl border border-gold-500/30 relative overflow-hidden">
+            <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="text-center lg:text-left max-w-2xl">
+                    <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-bold uppercase tracking-wider mb-3">
+                        Custom Event Styling Included
+                    </span>
+                    <h4 class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white">
+                        Planning a Wedding, Gender Reveal, or Corporate Open House?
+                    </h4>
+                    <p class="text-blush-100/90 text-sm sm:text-base mt-2.5 leading-relaxed">
+                        Every live station comes with our signature decorative setup—fairy-lit umbrellas, rustic woven canopies, floral arrangements, or custom-themed dessert tables tailored to your event palette.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full sm:w-auto">
+                    <button onclick="toggleDrawer(true)" class="px-6 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-maroon-950 font-bold text-sm shadow-gold transition text-center cursor-pointer">
+                        Review My Event Package (<span id="bannerCartCount">0</span>)
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 bg-maroon-950 text-blush-100 border-t border-gold-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+                <!-- Brand Col -->
+                <div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-maroon-800 border border-gold-500 flex items-center justify-center text-gold-400">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-display font-bold text-2xl text-white leading-none">Shy Delight <span class="text-gold-400 italic">by SK</span></h5>
+                            <span class="text-xs text-blush-200/80">Founder @selva_kumary84</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-blush-200/80 leading-relaxed mt-3">
+                        Your trusted partner for Halal Live Food Stations, Bespoke Dessert Tables, Traditional Palagaram Candy Walls & Custom Door Gifts.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-4 text-xs">
+                        <span class="px-2.5 py-1 rounded-full bg-white/10 text-emerald-300 font-medium">✓ 100% Halal</span>
+                        <span class="px-2.5 py-1 rounded-full bg-white/10 text-gold-300 font-medium">✓ SSM & KPM</span>
+                    </div>
+                </div>
+
+                <!-- Coverage Col -->
+                <div>
+                    <h6 class="font-display font-bold text-xl text-gold-400 mb-3">Service Coverage</h6>
+                    <ul class="space-y-2 text-sm text-blush-100/90">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-gold-400 mt-1"></i>
+                            <span><strong>HQ Kuala Lumpur</strong> — Covering Selangor, Klang Valley & All States Across Malaysia 🇲🇾</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-calendar-check text-gold-400 mt-1"></i>
+                            <span>Weddings, Engagements, Gender Reveals, Birthdays, Corporate Events & Festive Open Houses</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Direct Contact Col -->
+                <div>
+                    <h6 class="font-display font-bold text-xl text-gold-400 mb-3">Connect With Us</h6>
+                    <div class="space-y-3">
+                        <a href="https://wa.me/601151114515?text=Hi%20Shy%20Delight%20by%20SK!%20I%20would%20like%20to%20book%20a%20live%20station." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="flex items-center gap-3 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
+                            <div class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-blush-200/70">WhatsApp Hotline</div>
+                                <div class="text-sm font-bold text-white">011-5111 4515</div>
+                            </div>
+                        </a>
+
+                        <a href="https://www.instagram.com/shy_delight_by_sk" 
+                           target="_blank" rel="noopener noreferrer"
+                           class="flex items-center gap-3 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
+                            <div class="w-9 h-9 rounded-full bg-pink-500/20 text-pink-300 flex items-center justify-center text-lg">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-blush-200/70">Follow Our Setups on Instagram</div>
+                                <div class="text-sm font-bold text-white">@shy_delight_by_sk</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs text-blush-200/60 flex flex-col sm:flex-row items-center justify-between gap-2">
+                <p>© <span id="currentYear"></span> Shy Delight by SK. All rights reserved.</p>
+                <p>We Are Pleasure To Serve You ✦ Kuala Lumpur, Malaysia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Bottom Mobile/Desktop Cart Bar -->
+    <div id="floatingCartBar" class="fixed bottom-4 inset-x-4 sm:inset-x-auto sm:right-6 sm:w-96 z-40 transition-all duration-300 translate-y-28 opacity-0 pointer-events-none">
+        <div class="bg-maroon-900 text-white rounded-2xl p-3.5 shadow-2xl border border-gold-500/50 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gold-500 text-maroon-950 font-bold flex items-center justify-center text-base shrink-0">
+                    <span id="floatingCount">0</span>
+                </div>
+                <div>
+                    <div class="text-xs text-gold-300 font-semibold uppercase tracking-wide">Event Package Ready</div>
+                    <div id="floatingSubtitle" class="text-sm font-bold text-white truncate max-w-[160px] sm:max-w-[180px]">1 Station Selected</div>
+                </div>
+            </div>
+            <button onclick="toggleDrawer(true)" class="bg-white hover:bg-blush-50 text-maroon-900 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow transition shrink-0 cursor-pointer">
+                Review & Book <i class="fa-solid fa-arrow-right ml-1"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Slide-Over Event Booking Drawer -->
+    <div id="bookingDrawerBackdrop" onclick="toggleDrawer(false)" class="fixed inset-0 bg-maroon-950/60 backdrop-blur-xs z-50 hidden transition-opacity opacity-0"></div>
+    
+    <aside id="bookingDrawer" aria-label="Event Package & Booking Form" class="fixed top-0 right-0 h-full w-full sm:w-[480px] bg-cream z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="bg-maroon-900 text-white px-5 py-4 flex items-center justify-between border-b border-gold-500/30 shrink-0">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-clipboard-list text-gold-400 text-lg"></i>
+                <div>
+                    <h4 class="font-display font-bold text-xl leading-none">Your Event Package</h4>
+                    <p class="text-xs text-blush-200 mt-1">Customize stations & send booking to WhatsApp</p>
+                </div>
+            </div>
+            <button onclick="toggleDrawer(false)" aria-label="Close Drawer" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Drawer Scrollable Body -->
+        <div class="flex-1 overflow-y-auto p-5 space-y-6">
+            
+            <!-- Selected Stations List -->
+            <div>
+                <div class="flex items-center justify-between mb-3">
+                    <h5 class="text-xs font-bold uppercase tracking-wider text-maroon-800">Selected Stations (<span id="drawerItemCount">0</span>)</h5>
+                    <button id="clearCartBtn" onclick="clearCart()" class="hidden text-xs text-rose-600 hover:text-rose-800 font-semibold cursor-pointer">
+                        Clear All
+                    </button>
+                </div>
+
+                <!-- Empty Cart Message -->
+                <div id="emptyCartBox" class="bg-white rounded-2xl p-6 text-center border border-dashed border-blush-300">
+                    <div class="w-12 h-12 rounded-full bg-blush-100 text-maroon-800 flex items-center justify-center mx-auto mb-3">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </div>
+                    <p class="text-sm font-semibold text-maroon-900">Your event package is empty</p>
+                    <p class="text-xs text-stone-500 mt-1 mb-4">Add live food stations, dessert tables, or door gifts from the menu to request an instant quote.</p>
+                    <button onclick="toggleDrawer(false)" class="px-4 py-2 rounded-full bg-maroon-800 text-white text-xs font-semibold hover:bg-maroon-900 transition cursor-pointer">
+                        Browse Stations
+                    </button>
+                </div>
+
+                <!-- Cart Items Container -->
+                <div id="cartItemsList" class="space-y-3">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Event Booking Details Form -->
+            <form id="bookingForm" onsubmit="handleWhatsAppCheckout(event)" class="bg-white rounded-2xl p-4 sm:p-5 border border-blush-200 shadow-sm space-y-4">
+                <div class="border-b border-blush-100 pb-2.5">
+                    <h5 class="font-display font-bold text-xl text-maroon-900">Event & Customer Details</h5>
+                    <p class="text-xs text-stone-500">Fill in your event info so SK can check availability & prepare your quote.</p>
+                </div>
+
+                <!-- Validation Error Alert -->
+                <div id="formErrorAlert" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs font-medium flex items-start gap-2">
+                    <i class="fa-solid fa-circle-exclamation mt-0.5 text-rose-600"></i>
+                    <span id="formErrorMessage">Please complete all required fields.</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="custName" class="block text-xs font-semibold text-maroon-900 mb-1">Full Name <span class="text-rose-600">*</span></label>
+                        <input type="text" id="custName" required placeholder="e.g., Priya / Aina" 
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                    </div>
+                    <div>
+                        <label for="custPhone" class="block text-xs font-semibold text-maroon-900 mb-1">Contact Number <span class="text-rose-600">*</span></label>
+                        <input type="tel" id="custPhone" required placeholder="e.g., 012-345 6789" 
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="eventType" class="block text-xs font-semibold text-maroon-900 mb-1">Event Type <span class="text-rose-600">*</span></label>
+                        <select id="eventType" required class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                            <option value="Wedding / Reception">Wedding / Reception</option>
+                            <option value="Engagement / Tunang">Engagement / Tunang</option>
+                            <option value="Gender Reveal / Baby Shower">Gender Reveal / Baby Shower</option>
+                            <option value="Birthday Party">Birthday Party</option>
+                            <option value="Corporate Event">Corporate Event</option>
+                            <option value="Festival / Open House">Festival / Open House</option>
+                            <option value="Other Celebration">Other Celebration</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="guestCount" class="block text-xs font-semibold text-maroon-900 mb-1">Estimated Total Guests</label>
+                        <input type="text" id="guestCount" placeholder="e.g., 250 Pax" 
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                        <label for="eventDate" class="block text-xs font-semibold text-maroon-900 mb-1">Event Date <span class="text-rose-600">*</span></label>
+                        <input type="date" id="eventDate" required 
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                    </div>
+                    <div>
+                        <label for="eventTime" class="block text-xs font-semibold text-maroon-900 mb-1">Event Start Time</label>
+                        <input type="time" id="eventTime" 
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="eventVenue" class="block text-xs font-semibold text-maroon-900 mb-1">Event Venue / City & State <span class="text-rose-600">*</span></label>
+                    <input type="text" id="eventVenue" required placeholder="e.g., Dewan Perdana, Kuala Lumpur / Shah Alam, Selangor" 
+                           class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700">
+                </div>
+
+                <div>
+                    <label for="eventNotes" class="block text-xs font-semibold text-maroon-900 mb-1">Theme Colors / Special Requests</label>
+                    <textarea id="eventNotes" rows="2" placeholder="e.g., Pastel pink & gold theme, custom sticker wording, indoor hall..." 
+                              class="w-full px-3.5 py-2 rounded-xl bg-cream border border-blush-200 text-sm focus:outline-none focus:border-maroon-700"></textarea>
+                </div>
+
+                <!-- Checkout Action Buttons -->
+                <div class="pt-2 space-y-2.5">
+                    <button type="submit" 
+                            class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Send Order via WhatsApp</span>
+                    </button>
+
+                    <button type="button" onclick="copySummaryToClipboard()" 
+                            class="w-full py-2.5 px-4 rounded-xl bg-blush-100 hover:bg-blush-200 text-maroon-900 font-semibold text-xs transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>Copy Order Summary</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </aside>
+
+    <!-- Booking Confirmation Modal -->
+    <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-maroon-950/70 backdrop-blur-xs">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-gold-500/40 text-center transform transition-all">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4 text-3xl">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h4 class="font-display font-bold text-2xl sm:text-3xl text-maroon-900">Opening WhatsApp!</h4>
+            <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+                Your itemized event package has been formatted for <strong>Shy Delight by SK (011-5111 4515)</strong>. Simply tap <strong>Send</strong> in WhatsApp to confirm your date!
+            </p>
+
+            <!-- Preview Box -->
+            <div class="mt-4 p-3 rounded-2xl bg-cream border border-blush-200 text-left max-h-40 overflow-y-auto">
+                <pre id="modalSummaryPreview" class="text-[11px] font-sans text-maroon-950 whitespace-pre-wrap leading-relaxed"></pre>
+            </div>
+
+            <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+                <a id="modalDirectWaLink" href="#" target="_blank" rel="noopener noreferrer" 
+                   class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp"></i> Open WhatsApp Again
+                </a>
+                <button onclick="closeConfirmationModal()" 
+                        class="py-3 px-5 rounded-xl bg-blush-100 hover:bg-blush-200 text-maroon-900 font-semibold text-xs sm:text-sm transition cursor-pointer">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toastNotification" class="fixed top-20 right-4 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-maroon-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-gold-500/40 flex items-center gap-2.5 text-xs sm:text-sm font-medium">
+            <i id="toastIcon" class="fa-solid fa-circle-check text-gold-400"></i>
+            <span id="toastText">Added to your event package!</span>
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <script>
+        /**
+         * Complete Catalog of ALL 14 Signature Offerings from Shy Delight by SK
+         */
+        const STATIONS_DATA = [
+            {
+                id: 'premium-ice-cream',
+                name: 'Premium Ice Cream Live Station',
+                category: 'live-food',
+                categoryLabel: 'Live Food & Sweet',
+                badge: 'Most Popular',
+                icon: 'fa-ice-cream',
+                accentBg: 'from-rose-100 to-amber-50',
+                iconColor: 'text-rose-600',
+                description: 'Creamy scoops served live from our fairy-lit umbrella booth with assorted cones, cups, and colorful toppings.',
+                notePlaceholder: 'e.g., Vanilla, Chocolate, Strawberry, Mango...',
+                isDoorGift: false
+            },
+            {
+                id: 'coffee-tea-station',
+                name: 'Coffee & Tea Station',
+                category: 'beverages',
+                categoryLabel: 'Beverages',
+                badge: 'All-Day Crowd Pleaser',
+                icon: 'fa-mug-hot',
+                accentBg: 'from-amber-100 to-orange-50',
+                iconColor: 'text-amber-800',
+                description: 'Freshly brewed aromatic Teh Tarik, Masala Chai, and rich Coffee served hot with elegant disposable cups.',
+                notePlaceholder: 'e.g., Teh Tarik, Bru Coffee, Masala Tea...',
+                isDoorGift: false
+            },
+            {
+                id: 'dessert-station',
+                name: 'Dessert Station / Dessert Table',
+                category: 'sweet-dessert',
+                categoryLabel: 'Sweet & Dessert',
+                badge: 'Bespoke Styling',
+                icon: 'fa-cake-candles',
+                accentBg: 'from-pink-100 to-rose-50',
+                iconColor: 'text-pink-600',
+                description: 'Custom-styled dessert table ideal for Gender Reveals, Birthdays & Weddings—featuring cupcakes, tarts, puddings & themed decor.',
+                notePlaceholder: 'e.g., Gender Reveal blue/pink theme, macarons...',
+                isDoorGift: false
+            },
+            {
+                id: 'cotton-candy-station',
+                name: 'Cotton Candy Live Station',
+                category: 'sweet-dessert',
+                categoryLabel: 'Sweet & Dessert',
+                badge: 'Kids & Family Favorite',
+                icon: 'fa-cloud',
+                accentBg: 'from-fuchsia-100 to-pink-50',
+                iconColor: 'text-fuchsia-600',
+                description: 'Freshly spun fluffy pastel cotton candy made live on-site in custom colors to match your celebration theme.',
+                notePlaceholder: 'e.g., Pastel pink, baby blue, rainbow mix...',
+                isDoorGift: false
+            },
+            {
+                id: 'popcorn-station',
+                name: 'Popcorn Live Station',
+                category: 'live-food',
+                categoryLabel: 'Live Food Station',
+                badge: 'Freshly Popped',
+                icon: 'fa-film',
+                accentBg: 'from-yellow-100 to-amber-50',
+                iconColor: 'text-amber-600',
+                description: 'Warm, crunchy caramel-glazed popcorn popped fresh on location with irresistible aroma and neat serving packs.',
+                notePlaceholder: 'e.g., Sweet Caramel, Butter Salted...',
+                isDoorGift: false
+            },
+            {
+                id: 'cendol-station',
+                name: 'Cendol Live Station',
+                category: 'sweet-dessert',
+                categoryLabel: 'Malaysian Classic',
+                badge: 'Signature Classic',
+                icon: 'fa-bowl-rice',
+                accentBg: 'from-emerald-100 to-amber-50',
+                iconColor: 'text-emerald-700',
+                description: 'Refreshing shaved ice topped with rich Gula Melaka, creamy santan, green cendol jelly, red beans & sweet corn.',
+                notePlaceholder: 'e.g., Extra Gula Melaka, Pulut, Jagung...',
+                isDoorGift: false
+            },
+            {
+                id: 'apam-balik-station',
+                name: 'Apam Balik Live Station',
+                category: 'live-food',
+                categoryLabel: 'Malaysian Classic',
+                badge: 'Hot Off The Pan',
+                icon: 'fa-stroopwafel',
+                accentBg: 'from-amber-100 to-yellow-50',
+                iconColor: 'text-amber-700',
+                description: 'Crispy golden Malaysian turnovers cooked fresh on-site with roasted peanuts, sweet cream corn, butter & sugar.',
+                notePlaceholder: 'e.g., Crispy thin style, classic thick, chocolate...',
+                isDoorGift: false
+            },
+            {
+                id: 'panipuri-station',
+                name: 'Panipuri Live Station',
+                category: 'live-food',
+                categoryLabel: 'Live Food Station',
+                badge: 'Signature Setup ★',
+                icon: 'fa-utensils',
+                accentBg: 'from-orange-100 to-rose-50',
+                iconColor: 'text-orange-600',
+                description: 'Our viral signature setup! Crispy puris filled live with spiced potato mash, tamarind chutney & tangy mint-coriander pani shots.',
+                notePlaceholder: 'e.g., Mild spice level, extra sweet chutney...',
+                isDoorGift: false
+            },
+            {
+                id: 'buah-rojak-station',
+                name: 'Buah Rojak Live Station',
+                category: 'live-food',
+                categoryLabel: 'Live Food Station',
+                badge: 'Tangy & Fresh',
+                icon: 'fa-lemon',
+                accentBg: 'from-lime-100 to-amber-50',
+                iconColor: 'text-lime-700',
+                description: 'Crisp tropical fruits tossed fresh with thick homemade sweet-spicy rojak sauce and generous crushed roasted peanuts.',
+                notePlaceholder: 'e.g., Separate chili, extra crushed peanuts...',
+                isDoorGift: false
+            },
+            {
+                id: 'breakfast-hitea-station',
+                name: 'Breakfast / Hi-Tea Station',
+                category: 'live-food',
+                categoryLabel: 'Live Food Station',
+                badge: 'Event Catering',
+                icon: 'fa-plate-wheat',
+                accentBg: 'from-rose-100 to-orange-50',
+                iconColor: 'text-maroon-800',
+                description: 'Curated morning or afternoon spread featuring traditional kuih-muih, savory bites, sandwiches & warm beverages.',
+                notePlaceholder: 'e.g., Curry puffs, samosas, traditional kuih...',
+                isDoorGift: false
+            },
+            {
+                id: 'door-gifts',
+                name: 'Door Gifts & Custom Gift Boxes',
+                category: 'door-gifts',
+                categoryLabel: 'Door Gifts',
+                badge: 'Custom Branding',
+                icon: 'fa-gift',
+                accentBg: 'from-pink-100 to-purple-50',
+                iconColor: 'text-purple-700',
+                description: 'Personalized fridge magnets, custom event stickers, curated gift boxes & appreciation packs tailored with your names & date.',
+                notePlaceholder: 'e.g., Custom magnets, Deepavali/Wedding sticker text...',
+                isDoorGift: true
+            },
+            {
+                id: 'sumangali-set',
+                name: 'Sumangali Set',
+                category: 'door-gifts',
+                categoryLabel: 'Traditional Ceremonial',
+                badge: 'Auspicious Set',
+                icon: 'fa-spa',
+                accentBg: 'from-amber-100 to-rose-100',
+                iconColor: 'text-maroon-800',
+                description: 'Thoughtfully curated traditional Sumangali auspicious gift sets arranged with elegance for weddings & sacred ceremonies.',
+                notePlaceholder: 'e.g., Number of sets, ribbon color preference...',
+                isDoorGift: true
+            },
+            {
+                id: 'palagaram-candy-wall',
+                name: 'The First Indian Traditional Palagaram Candy Wall',
+                category: 'door-gifts',
+                categoryLabel: 'Traditional Signature',
+                badge: 'First in Malaysia ✦',
+                icon: 'fa-table-cells',
+                accentBg: 'from-red-100 to-amber-100',
+                iconColor: 'text-red-700',
+                description: 'A show-stopping display wall stocked with authentic Indian traditional sweets & savory palagaram snacks for guests to enjoy.',
+                notePlaceholder: 'e.g., Murukku, Athirasam, Laddu, Mysore Pak...',
+                isDoorGift: false
+            },
+            {
+                id: 'lemonade-station',
+                name: 'Lemonade Live Station',
+                category: 'beverages',
+                categoryLabel: 'Beverages & Coolers',
+                badge: 'Chilled & Refreshing',
+                icon: 'fa-glass-water',
+                accentBg: 'from-sky-100 to-yellow-50',
+                iconColor: 'text-sky-600',
+                description: 'Zesty, ice-cold freshly squeezed lemonade & sparkling coolers served in stylish dispensers—perfect for warm Malaysian afternoons.',
+                notePlaceholder: 'e.g., Classic Mint Lemonade, Blue Lagoon, Rose...',
+                isDoorGift: false
+            }
+        ];
+
+        // Application State
+        let activeCategory = 'all';
+        let searchQuery = '';
+        let eventCart = []; // Array of { uid, stationId, name, paxTier, customQty, note }
+
+        // Initialize Page
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Set minimum date on date picker to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('eventDate').setAttribute('min', today);
+
+            renderStations();
+            setupEventListeners();
+        });
+
+        // Setup Filter Tabs & Search Listeners
+        function setupEventListeners() {
+            const tabs = document.querySelectorAll('.filter-tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => {
+                        t.classList.remove('active', 'bg-maroon-800', 'text-white', 'shadow-sm');
+                        t.classList.add('bg-blush-50', 'text-maroon-800', 'border', 'border-blush-200');
+                    });
+                    tab.classList.add('active', 'bg-maroon-800', 'text-white', 'shadow-sm');
+                    tab.classList.remove('bg-blush-50', 'text-maroon-800', 'border', 'border-blush-200');
+                    
+                    activeCategory = tab.getAttribute('data-category');
+                    renderStations();
+                });
+            });
+
+            const searchInput = document.getElementById('stationSearch');
+            const clearBtn = document.getElementById('clearSearchBtn');
+            searchInput.addEventListener('input', (e) => {
+                searchQuery = e.target.value.trim().toLowerCase();
+                clearBtn.classList.toggle('hidden', searchQuery.length === 0);
+                renderStations();
+            });
+        }
+
+        function clearSearch() {
+            const searchInput = document.getElementById('stationSearch');
+            searchInput.value = '';
+            searchQuery = '';
+            document.getElementById('clearSearchBtn').classList.add('hidden');
+            renderStations();
+        }
+
+        function resetFilters() {
+            clearSearch();
+            document.querySelector('.filter-tab[data-category="all"]').click();
+        }
+
+        // Render Station Cards
+        function renderStations() {
+            const grid = document.getElementById('stationsGrid');
+            const emptyState = document.getElementById('emptySearchState');
+
+            const filtered = STATIONS_DATA.filter(station => {
+                const matchesCat = activeCategory === 'all' || station.category === activeCategory;
+                const matchesSearch = !searchQuery || 
+                    station.name.toLowerCase().includes(searchQuery) ||
+                    station.description.toLowerCase().includes(searchQuery) ||
+                    station.categoryLabel.toLowerCase().includes(searchQuery);
+                return matchesCat && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+
+            grid.innerHTML = filtered.map(station => {
+                const paxOptions = station.isDoorGift 
+                    ? `
+                        <option value="50 Sets / Pcs">50 Sets / Pcs</option>
+                        <option value="100 Sets / Pcs" selected>100 Sets / Pcs</option>
+                        <option value="200 Sets / Pcs">200 Sets / Pcs</option>
+                        <option value="300 Sets / Pcs">300 Sets / Pcs</option>
+                        <option value="500+ Sets / Pcs">500+ Sets / Pcs</option>
+                        <option value="Custom Quantity">Custom Quantity (Specify in Notes)</option>
+                      `
+                    : `
+                        <option value="100 Pax" selected>100 Pax Package</option>
+                        <option value="200 Pax">200 Pax Package</option>
+                        <option value="300 Pax">300 Pax Package</option>
+                        <option value="500+ Pax">500+ Pax Package</option>
+                        <option value="Custom Pax">Custom Pax (Specify in Notes)</option>
+                      `;
+
+                return `
+                <article class="bg-white rounded-3xl border border-blush-200 shadow-soft hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden group">
+                    <!-- Decorative Top Header -->
+                    <div class="bg-gradient-to-r ${station.accentBg} p-5 border-b border-blush-100 flex items-start justify-between gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center ${station.iconColor} text-xl group-hover:scale-105 transition-transform shrink-0">
+                            <i class="fa-solid ${station.icon}"></i>
+                        </div>
+                        <div class="flex flex-col items-end gap-1.5">
+                            <span class="px-2.5 py-0.5 rounded-full bg-white/90 text-maroon-900 text-[11px] font-bold shadow-2xs">
+                                ${station.badge}
+                            </span>
+                            <span class="text-[11px] font-medium text-maroon-700/80">
+                                ${station.categoryLabel}
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Card Content -->
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-display font-bold text-xl sm:text-2xl text-maroon-950 leading-snug">
+                                ${station.name}
+                            </h4>
+                            <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">
+                                ${station.description}
+                            </p>
+                        </div>
+
+                        <!-- Interactive Package Selection Controls -->
+                        <div class="mt-5 pt-4 border-t border-blush-100 space-y-3">
+                            <div>
+                                <label for="pax-${station.id}" class="block text-[11px] font-bold uppercase tracking-wider text-maroon-800 mb-1">
+                                    ${station.isDoorGift ? 'Select Quantity Tier' : 'Select Guest Portion (Pax)'}
+                                </label>
+                                <select id="pax-${station.id}" class="w-full px-3 py-2.5 rounded-xl bg-cream border border-blush-200 text-xs sm:text-sm font-semibold text-maroon-950 focus:outline-none focus:border-maroon-700 cursor-pointer">
+                                    ${paxOptions}
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="note-${station.id}" class="block text-[11px] font-semibold text-stone-500 mb-1">
+                                    Optional Flavor / Theme Notes
+                                </label>
+                                <input type="text" id="note-${station.id}" placeholder="${station.notePlaceholder}" 
+                                       class="w-full px-3 py-2 rounded-xl bg-cream border border-blush-200 text-xs text-maroon-950 placeholder-stone-400 focus:outline-none focus:border-maroon-700">
+                            </div>
+
+                            <button type="button" onclick="addToPackage('${station.id}', this)" 
+                                    class="w-full py-3 px-4 rounded-xl bg-maroon-800 hover:bg-maroon-900 active:scale-[0.98] text-white font-semibold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-plus text-gold-400"></i>
+                                <span>Add to Event Package</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        // Add Item to Event Package Cart
+        function addToPackage(stationId, btnElement) {
+            const station = STATIONS_DATA.find(s => s.id === stationId);
+            if (!station) return;
+
+            const paxSelect = document.getElementById(`pax-${stationId}`);
+            const noteInput = document.getElementById(`note-${stationId}`);
+            
+            const paxTier = paxSelect ? paxSelect.value : '100 Pax';
+            const note = noteInput ? noteInput.value.trim() : '';
+
+            // Add entry to cart
+            eventCart.push({
+                uid: Date.now().toString(36) + Math.random().toString(36).substring(2, 6),
+                stationId: station.id,
+                name: station.name,
+                paxTier: paxTier,
+                note: note,
+                isDoorGift: station.isDoorGift
+            });
+
+            // Clear note input after adding for convenience
+            if (noteInput) noteInput.value = '';
+
+            // Instant visual feedback on button
+            if (btnElement) {
+                const originalHTML = btnElement.innerHTML;
+                btnElement.classList.remove('bg-maroon-800', 'hover:bg-maroon-900');
+                btnElement.classList.add('bg-emerald-600');
+                btnElement.innerHTML = `<i class="fa-solid fa-check"></i> <span>Added to Package!</span>`;
+                
+                setTimeout(() => {
+                    btnElement.classList.remove('bg-emerald-600');
+                    btnElement.classList.add('bg-maroon-800', 'hover:bg-maroon-900');
+                    btnElement.innerHTML = originalHTML;
+                }, 1100);
+            }
+
+            updateCartUI();
+            showToast(`Added "${station.name}" (${paxTier})`);
+        }
+
+        // Update Pax Tier directly inside the Slide-Over Cart
+        function updateCartItemPax(uid, newPax) {
+            const item = eventCart.find(i => i.uid === uid);
+            if (item) {
+                item.paxTier = newPax;
+            }
+        }
+
+        // Update Note directly inside the Slide-Over Cart
+        function updateCartItemNote(uid, newNote) {
+            const item = eventCart.find(i => i.uid === uid);
+            if (item) {
+                item.note = newNote.trim();
+            }
+        }
+
+        // Remove single item from cart
+        function removeCartItem(uid) {
+            eventCart = eventCart.filter(i => i.uid !== uid);
+            updateCartUI();
+        }
+
+        // Clear entire cart
+        function clearCart() {
+            eventCart = [];
+            updateCartUI();
+            showToast('Package cleared');
+        }
+
+        // Synchronize Badges, Floating Cart Bar & Drawer List
+        function updateCartUI() {
+            const count = eventCart.length;
+
+            // Update Badges
+            document.getElementById('headerCartBadge').textContent = count;
+            document.getElementById('drawerItemCount').textContent = count;
+            document.getElementById('bannerCartCount').textContent = count;
+            document.getElementById('floatingCount').textContent = count;
+
+            // Floating Bar Visibility
+            const floatingBar = document.getElementById('floatingCartBar');
+            const floatingSubtitle = document.getElementById('floatingSubtitle');
+            if (count > 0) {
+                floatingBar.classList.remove('translate-y-28', 'opacity-0', 'pointer-events-none');
+                floatingSubtitle.textContent = count === 1 
+                    ? eventCart[0].name 
+                    : `${count} Stations Selected`;
+            } else {
+                floatingBar.classList.add('translate-y-28', 'opacity-0', 'pointer-events-none');
+            }
+
+            // Drawer Items List
+            const emptyBox = document.getElementById('emptyCartBox');
+            const listContainer = document.getElementById('cartItemsList');
+            const clearBtn = document.getElementById('clearCartBtn');
+
+            if (count === 0) {
+                emptyBox.classList.remove('hidden');
+                listContainer.innerHTML = '';
+                clearBtn.classList.add('hidden');
+                return;
+            }
+
+            emptyBox.classList.add('hidden');
+            clearBtn.classList.remove('hidden');
+
+            listContainer.innerHTML = eventCart.map((item, index) => {
+                const tiers = item.isDoorGift 
+                    ? ['50 Sets / Pcs', '100 Sets / Pcs', '200 Sets / Pcs', '300 Sets / Pcs', '500+ Sets / Pcs', 'Custom Quantity']
+                    : ['100 Pax', '200 Pax', '300 Pax', '500+ Pax', 'Custom Pax'];
+
+                const optionsHTML = tiers.map(t => 
+                    `<option value="${t}" ${item.paxTier === t ? 'selected' : ''}>${t}</option>`
+                ).join('');
+
+                return `
+                <div class="bg-white rounded-2xl p-3.5 border border-blush-200 shadow-2xs space-y-2.5">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="flex items-start gap-2">
+                            <span class="w-5 h-5 rounded-full bg-maroon-100 text-maroon-800 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                                ${index + 1}
+                            </span>
+                            <h6 class="font-bold text-sm text-maroon-950 leading-snug">${item.name}</h6>
+                        </div>
+                        <button type="button" onclick="removeCartItem('${item.uid}')" aria-label="Remove item" 
+                                class="text-stone-400 hover:text-rose-600 p-1 transition cursor-pointer">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pl-7">
+                        <select onchange="updateCartItemPax('${item.uid}', this.value)" 
+                                class="px-2.5 py-1.5 rounded-lg bg-cream border border-blush-200 text-xs font-semibold text-maroon-900 focus:outline-none focus:border-maroon-700">
+                            ${optionsHTML}
+                        </select>
+                        <input type="text" value="${escapeHtml(item.note)}" 
+                               onchange="updateCartItemNote('${item.uid}', this.value)"
+                               placeholder="Add flavor/theme note..." 
+                               class="px-2.5 py-1.5 rounded-lg bg-cream border border-blush-200 text-xs text-maroon-950 focus:outline-none focus:border-maroon-700">
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        // Slide-over Drawer Open/Close
+        function toggleDrawer(open) {
+            const backdrop = document.getElementById('bookingDrawerBackdrop');
+            const drawer = document.getElementById('bookingDrawer');
+
+            if (open) {
+                backdrop.classList.remove('hidden');
+                requestAnimationFrame(() => {
+                    backdrop.classList.remove('opacity-0');
+                    drawer.classList.remove('translate-x-full');
+                });
+                document.body.style.overflow = 'hidden';
+            } else {
+                backdrop.classList.add('opacity-0');
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => {
+                    backdrop.classList.add('hidden');
+                }, 300);
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Build Formatted WhatsApp Booking Message
+        function buildOrderSummaryText() {
+            const name = document.getElementById('custName').value.trim() || 'Not specified';
+            const phone = document.getElementById('custPhone').value.trim() || 'Not specified';
+            const eventType = document.getElementById('eventType').value;
+            const guestCount = document.getElementById('guestCount').value.trim() || 'Not specified';
+            const eventDate = document.getElementById('eventDate').value || 'To be confirmed';
+            const eventTime = document.getElementById('eventTime').value || 'To be confirmed';
+            const venue = document.getElementById('eventVenue').value.trim() || 'Not specified';
+            const notes = document.getElementById('eventNotes').value.trim();
+
+            let lines = [
+                `✨ *NEW EVENT BOOKING INQUIRY — SHY DELIGHT BY SK* ✨`,
+                ``,
+                `👤 *Customer Details:*`,
+                `• Name: ${name}`,
+                `• Phone: ${phone}`,
+                ``,
+                `🎉 *Event Information:*`,
+                `• Event Type: ${eventType}`,
+                `• Date: ${eventDate}`,
+                `• Time: ${eventTime}`,
+                `• Venue / Location: ${venue}`,
+                `• Est. Total Guests: ${guestCount}`,
+                ``
+            ];
+
+            if (eventCart.length > 0) {
+                lines.push(`🍽️ *Selected Stations & Packages (${eventCart.length}):*`);
+                eventCart.forEach((item, idx) => {
+                    let entry = `${idx + 1}. *${item.name}* — [${item.paxTier}]`;
+                    if (item.note) {
+                        entry += `\n    _Note: ${item.note}_`;
+                    }
+                    lines.push(entry);
+                });
+            } else {
+                lines.push(`🍽️ *Selected Stations:* General Package Inquiry`);
+            }
+
+            if (notes) {
+                lines.push(``);
+                lines.push(`🎨 *Theme / Special Requests:*`);
+                lines.push(`${notes}`);
+            }
+
+            lines.push(``);
+            lines.push(`Please share quotation & availability for our event date. Thank you! 🙏`);
+
+            return lines.join('\n');
+        }
+
+        // Handle Form Submission & Launch WhatsApp
+        function handleWhatsAppCheckout(e) {
+            e.preventDefault();
+            const errorAlert = document.getElementById('formErrorAlert');
+            const errorMsg = document.getElementById('formErrorMessage');
+
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const eventDate = document.getElementById('eventDate').value;
+            const venue = document.getElementById('eventVenue').value.trim();
+
+            if (!name || !phone || !eventDate || !venue) {
+                errorMsg.textContent = 'Please fill in your Name, Contact Number, Event Date, and Venue.';
+                errorAlert.classList.remove('hidden');
+                return;
+            }
+
+            if (eventCart.length === 0) {
+                errorMsg.textContent = 'Please add at least 1 Live Station or Service to your package first.';
+                errorAlert.classList.remove('hidden');
+                return;
+            }
+
+            errorAlert.classList.add('hidden');
+
+            const summaryText = buildOrderSummaryText();
+            const encodedText = encodeURIComponent(summaryText);
+            const whatsappUrl = `https://wa.me/601151114515?text=${encodedText}`;
+
+            // Populate & Show Confirmation Modal
+            document.getElementById('modalSummaryPreview').textContent = summaryText;
+            document.getElementById('modalDirectWaLink').href = whatsappUrl;
+            
+            toggleDrawer(false);
+            const modal = document.getElementById('confirmationModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            // Open WhatsApp in new tab/app
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        function closeConfirmationModal() {
+            const modal = document.getElementById('confirmationModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Copy Order Summary Fallback (Using textarea + execCommand for reliable iFrame/mobile support)
+        function copySummaryToClipboard() {
+            const summaryText = buildOrderSummaryText();
+            const tempTextarea = document.createElement('textarea');
+            tempTextarea.value = summaryText;
+            tempTextarea.style.position = 'fixed';
+            tempTextarea.style.left = '-9999px';
+            document.body.appendChild(tempTextarea);
+            tempTextarea.select();
+            
+            try {
+                document.execCommand('copy');
+                showToast('Order summary copied to clipboard!');
+            } catch (err) {
+                showToast('Unable to copy automatically. Please select text.');
+            }
+            
+            document.body.removeChild(tempTextarea);
+        }
+
+        // Toast Feedback Helper
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastText').textContent = message;
+
+            toast.classList.remove('translate-x-full', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-x-full', 'opacity-0');
+            }, 2600);
+        }
+
+        // Escape HTML helper for user input safety
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+    </script>
+</body>
+</html>
